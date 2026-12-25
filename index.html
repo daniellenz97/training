@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Training</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Training">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="theme-color" content="#161616">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="icon" type="image/png" href="icon.png">
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100dvh;display:grid;place-content:center;justify-items:center;gap:20px;padding:32px 24px;background:#161616;color:#f2f5f8;font:17px/1.5 system-ui,sans-serif;text-align:center}
+img{width:128px;height:128px;border-radius:28px;outline:1px solid #333}
+h1{font-size:24px;margin:0}
+p{margin:0;max-width:32ch;color:#b9c3cc}
+a{display:inline-block;background:#54A9FF;color:#161616;font-weight:600;text-decoration:none;padding:13px 24px;border-radius:12px}
+[hidden]{display:none}
+</style>
+</head>
+<body>
+<img src="icon.png" alt="">
+<h1>Training</h1>
+<p id="hint">In Safari auf „Teilen“ tippen, dann „Zum Home-Bildschirm“ und „Als Web-App öffnen“ wählen.</p>
+<a id="open" href="https://claude.ai/artifact/FuPNRbvTGsBpRJU1jjyHrF">Trainings-App öffnen</a>
+<script>
+// Nur beim Start vom Homebildschirm weiterleiten, damit sich die Seite in Safari hinzufügen lässt
+var app = navigator.standalone === true || matchMedia('(display-mode: standalone)').matches;
+if (app) {
+  document.getElementById('hint').hidden = true;
+  location.href = document.getElementById('open').href;
+}
+</script>
+</body>
+</html>
